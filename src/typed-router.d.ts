@@ -19,9 +19,10 @@ declare module 'vue-router/auto-routes' {
    */
   export interface RouteNamedMap {
     '/': RouteRecordInfo<'/', '/', Record<never, never>, Record<never, never>>,
-    '/[...all]': RouteRecordInfo<'/[...all]', '/:all(.*)', { all: ParamValue<true> }, { all: ParamValue<false> }>,
-    '/about': RouteRecordInfo<'/about', '/about', Record<never, never>, Record<never, never>>,
-    '/hi/[name]': RouteRecordInfo<'/hi/[name]', '/hi/:name', { name: ParamValue<true> }, { name: ParamValue<false> }>,
+    '/BusinessCards': RouteRecordInfo<'/BusinessCards', '/BusinessCards', Record<never, never>, Record<never, never>>,
+    '/LargeFormat': RouteRecordInfo<'/LargeFormat', '/LargeFormat', Record<never, never>, Record<never, never>>,
+    '/Printing': RouteRecordInfo<'/Printing', '/Printing', Record<never, never>, Record<never, never>>,
     '/README': RouteRecordInfo<'/README', '/README', Record<never, never>, Record<never, never>>,
+    '/Services': RouteRecordInfo<'/Services', '/Services', Record<never, never>, Record<never, never>>,
   }
 }
