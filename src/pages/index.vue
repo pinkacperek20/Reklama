@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { ref } from 'vue'
+import Services from '../components/services.vue'
 
 const servicesSection = ref<HTMLElement | null>(null)
 
@@ -12,48 +13,40 @@ function scrollToServices() {
   <section class="home">
     <!-- Hero Section -->
     <div class="hero">
-      <h1>Witamy w Ad Services</h1>
-      <p>Twój partner w reklamie cyfrowej i drukowanej.</p>
+      <h1>Welcome to Ad Services</h1>
+      <p>Your partner in digital and print advertising.</p>
       <button @click="scrollToServices">
-        Poznaj nasze usługi
+        Discover our services
       </button>
     </div>
 
     <!-- Services Section -->
     <section ref="servicesSection" class="services">
-      <h2>Nasze usługi</h2>
-      <div class="cards">
-        <router-link class="card card-digital" to="/business-cards">
-          Wizytówki
-        </router-link>
-        <router-link class="card card-printing" to="/printing">
-          Poligrafia
-        </router-link>
-        <router-link class="card card-large" to="/large-format">
-          Druki wielkoformatowe
-        </router-link>
-        <div class="card card-branding">
-          Branding i projektowanie
-        </div>
+      <div>
+        <Services />
       </div>
     </section>
 
     <!-- About Section -->
     <section class="about">
-      <h2>O nas</h2>
+      <h2>About us</h2>
       <p>
-        Jesteśmy agencją reklamową oferującą kompleksowe usługi w zakresie reklamy
-        cyfrowej i drukowanej. Pomagamy firmom budować widoczność i rozpoznawalność
-        dzięki kreatywnym projektom i profesjonalnym materiałom.
+        We are a modern advertising agency specializing in comprehensive solutions in digital and print advertising.
+        We support companies at every stage of building their image — from design, through production, to final implementation.
+        Our mission is to create materials that not only attract attention but also strengthen brand recognition and help achieve real business goals.
+        With experience, creativity, and the use of the latest technologies, we deliver products and services at the highest level.
+        We believe that good advertising is a combination of aesthetics, functionality, and strategy — which is why we approach each project individually, paying attention to every detail.
+        We collaborate with both small companies and large enterprises, offering solutions tailored to their needs and budgets.
       </p>
     </section>
     <!-- Clients Section -->
     <section class="clients">
-      <h2>Nasi klienci</h2>
+      <h2>Our</h2>
       <p class="subtitle">
-        Zaufali nam zarówno duże marki, jak i lokalne firmy:
+        They trusted us — both major brands and local businesses:
       </p>
-
+      <!-- Nie wiedziale czy dodawac jakiś konkretnych klientów więc sa  po prostu przykłady -->
+      <!-- I też te wykomentowane linie są na ewentualne logo klienta -->
       <div class="client-grid">
         <a class="client-logo" href="https://youtube.com" target="_blank" rel="noopener">
           <!-- <img src="/src/assets/logos/pobrany plik.png" alt="Firma A" /> -->
@@ -86,24 +79,24 @@ function scrollToServices() {
         </a>
       </div>
     </section>
-    <!-- Contact Section -->
+    <!-- Contact Info -->
     <section class="contact">
-      <h2>Kontakt</h2>
+      <h2>Contact</h2>
       <div class="contact-box">
         <form>
-          <input type="text" placeholder="Imię i nazwisko" required>
-          <input type="email" placeholder="Adres e-mail" required>
-          <textarea placeholder="Twoja wiadomość" required />
+          <input type="text" placeholder="Name and surname" required>
+          <input type="email" placeholder="e-mail adress" required>
+          <textarea placeholder="Your message" required />
           <button type="submit">
-            Wyślij wiadomość
+            Send Message
           </button>
         </form>
 
         <div class="info">
-          <h3>Dane kontaktowe</h3>
-          <p><strong>Email:</strong> kontakt@adservices.pl</p>
-          <p><strong>Telefon:</strong> +48 555 444 333</p>
-          <p><strong>Adres:</strong> Warszawa, ul. Reklamowa 12</p>
+          <h3>Contact info</h3>
+          <p><strong>Email:</strong> contact@adservices.com</p>
+          <p><strong>Phone number:</strong> +48 555 444 333</p>
+          <p><strong>Adress:</strong> Detroit, ul. Advertising 12</p>
         </div>
       </div>
     </section>

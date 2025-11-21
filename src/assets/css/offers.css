@@ -1,0 +1,192 @@
+.category-box {
+  padding: 2.5rem;
+  border-radius: 1.8rem;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  transition: 0.3s ease;
+}
+
+.category-box:hover {
+  transform: translateY(-4px);
+}
+
+/* -------------------------------------------------------
+   Przycisk wroc
+------------------------------------------------------- */
+.back-btn {
+  padding: 10px 22px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgb(0, 4, 201);
+  color: rgb(255, 255, 255);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.5);
+  transform: translateX(-5px);
+}
+
+/* -------------------------------------------------------
+   Przycisk listy ofert
+------------------------------------------------------- */
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.service-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+/* -------------------------------------------------------
+   Przycisk ofert
+------------------------------------------------------- */
+.service-btn {
+  width: 100%;
+  padding: 1.2rem 1.4rem;
+  border-radius: 16px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white;
+  border: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  text-align: left;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.service-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+}
+
+/* -------------------------------------------------------
+   Karta detali serwisu
+------------------------------------------------------- */
+.service-details {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 1.3rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.35s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Obraz */
+.service-image {
+  width: 170px;
+  height: 130px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  transition: 0.3s ease;
+}
+
+.service-image:hover {
+  transform: scale(1.05);
+}
+
+/* zawartosc tekstowa */
+.text-content {
+  flex: 1;
+  color: white;
+  font-size: 1rem;
+  line-height: 1.55rem;
+}
+
+.text-content strong {
+  color: #ffe4a6;
+}
+
+/* -------------------------------------------------------
+   Kolory
+------------------------------------------------------- */
+
+.orange {
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+}
+.blue {
+  background: linear-gradient(135deg, #1e5bff, #4bc0ff);
+}
+.green {
+  background: linear-gradient(135deg, #16a34a, #4ade80);
+}
+.pink {
+  background: linear-gradient(135deg, #e02172, #ff72c6);
+}
+.purple {
+  background: linear-gradient(135deg, #8e44ad, #c47bff);
+}
+.red {
+  background: linear-gradient(135deg, #e74c3c, #ff8a80);
+}
+.teal {
+  background: linear-gradient(135deg, #1abc9c, #7fffd4);
+}
+.darkblue {
+  background: linear-gradient(135deg, #2c3e50, #4a6fa5);
+}
+.indigo {
+  background: linear-gradient(135deg, #4c51bf, #7f9cff);
+}
+
+/* -------------------------------------------------------
+   Animacja zjeżdżania
+------------------------------------------------------- */
+.slide-fade-enter-active,
+.slide-fade-leave-active {
+  transition: all 0.35s ease;
+}
+
+.slide-fade-enter-from,
+.slide-fade-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+/* -------------------------------------------------------
+   Dostosowanie do urządzeń
+------------------------------------------------------- */
+@media (max-width: 768px) {
+  .category-box {
+    padding: 1.8rem;
+  }
+
+  .service-details {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .service-image {
+    width: 100%;
+    height: 180px;
+  }
+
+  .service-btn {
+    font-size: 1.15rem;
+  }
+}
